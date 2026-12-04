@@ -2,7 +2,7 @@
   "rewrites": [
     {
       "source": "/api/(.*)",
-      "destination": "https://sonora-api-q5jt.onrender.com"
+      "destination": "https://sonora-api-q5jt.onrender.com/api/$1"
     }
   ]
 }
